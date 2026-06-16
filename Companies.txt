@@ -1,0 +1,374 @@
+SA
+Saarthee AI
+
+Tech
+
+BL
+Blogstorm.ai
+
+Tech
+
+SI
+Sprih Innovations
+
+Tech
+
+MT
+Multi TV Tech Solution
+
+Tech
+
+ED
+Exposys Data Labs
+
+Tech
+
+DT
+Dyyota Tech Pvt. Ltd.
+
+Tech
+
+AI
+Avaomme Infotech Pvt. Ltd.
+
+Tech
+
+AS
+Averixus Solutions Pvt. Ltd.
+
+Tech
+
+MT
+Mindseekers Technologies Pvt. Ltd.
+
+Tech
+
+TT
+Triapti Technologies Pvt. Ltd.
+
+Tech
+
+TT
+Triptivo Technologies Pvt. Ltd. (Taxi Bazar)
+
+Tech
+
+JM
+JS Mobileon Pvt. Ltd.
+
+Tech
+
+GT
+GoodEd Technologies Pvt. Ltd.
+
+Tech
+
+AS
+Ambient Scientific India Pvt. Ltd.
+
+Tech
+
+BT
+Bit to Byte Robotics
+
+Tech
+
+ST
+Stemrobo Technology
+
+Tech
+
+AC
+Anatech Consulting Services
+
+Tech
+
+ES
+Elevate Standard
+
+Tech
+
+NI
+Navitasys India
+
+Tech
+
+HS
+Hero Steels Limited
+
+Core / Engg
+
+GC
+Gherzi Consulting Engineers Pvt. Ltd.
+
+Core / Engg
+
+JG
+Juniper Green Energy
+
+Core / Engg
+
+OP
+Oriana Power Limited
+
+Core / Engg
+
+CE
+Cosmos Engineering Works
+
+Core / Engg
+
+PI
+Precise Industrial Solutions Pvt. Ltd.
+
+Core / Engg
+
+BI
+Blacklead Infratech Private Limited
+
+Core / Engg
+
+SC
+Satiq Concrete Manufacturer Pvt. Ltd.
+
+Core / Engg
+
+ED
+Environmental Design
+
+Core / Engg
+
+DS
+Design2Occupancy Services LLP
+
+Core / Engg
+
+GT
+Gabion Technology India Ltd.
+
+Core / Engg
+
+LM
+Liger Mobility Pvt. Ltd.
+
+Core / Engg
+
+US
+UE Systems Imena Pvt. Ltd.
+
+Core / Engg
+
+KI
+KISCO India Private Limited
+
+Core / Engg
+
+FF
+Future First
+
+Finance
+
+FV
+Finlight Ventures Pvt. Ltd.
+
+Finance
+
+DT
+Decision Tree Analytics and Services
+
+Consulting
+
+SC
+Strader Consult Pvt. Ltd.
+
+Consulting
+
+AC
+Anatech Consulting Services
+
+Consulting
+
+CC
+Choice Consultancy Service Pvt. Ltd.
+
+Consulting
+
+NI
+NeenOpal Intelligent Solutions Pvt. Ltd.
+
+Consulting
+
+OW
+Oswal Woollen Mills Ltd.
+
+FMCG / Consumer
+
+JJ
+Jay Jay Mills Pvt. Ltd.
+
+FMCG / Consumer
+
+SP
+Sportsking
+
+FMCG / Consumer
+
+RP
+Raspa Pharma Private Limited
+
+FMCG / Consumer
+
+PC
+Punjab Chemicals and Crop Protection Ltd.
+
+FMCG / Consumer
+
+LE
+Looop Enterprises Ltd.
+
+FMCG / Consumer
+
+AY
+Ayudo
+
+FMCG / Consumer
+
+GE
+Giri Exports
+
+FMCG / Consumer
+
+KI
+Keerthi Impex
+
+FMCG / Consumer
+
+NR
+Neelkanth Rubber Mills
+
+FMCG / Consumer
+
+KA
+Kantumpapers
+
+FMCG / Consumer
+
+KU
+Kuantumpapers
+
+FMCG / Consumer
+
+RH
+Ricela Health Foods Ltd.
+
+FMCG / Consumer
+
+MS
+Millennial Scientific Private Ltd.
+
+FMCG / Consumer
+
+GO
+Government of Andhra Pradesh Water Resources Department
+
+PSU / Govt
+
+LE
+LearnFlu Edutech
+
+Edtech
+
+AL
+Addictive Learning Technologies LTD
+
+Edtech
+
+GE
+Gladify Edutech Pvt. Ltd.
+
+Edtech
+
+LE
+Leadlly Edusolutions Pvt. Ltd.
+
+Edtech
+
+UA
+Unlox Academy
+
+Edtech
+
+MM
+Matiks Mental Arithmetic Private Ltd.
+
+Edtech
+
+MS
+Menrol Skills Pvt. Ltd.
+
+Edtech
+
+LF
+Levelup for Women
+
+Edtech
+
+MA
+Maxop
+
+Other
+
+AO
+AAPT Outsourcing Solutions Pvt. Ltd.
+
+Other
+
+AF
+Aggarsain Fibers Pvt. Ltd.
+
+Other
+
+BL
+BlockExcel Pvt. Ltd.
+
+Other
+
+ET
+Excellence Technology
+
+Other
+
+GA
+Guangdong Academy of Agricultural Sciences
+
+Other
+
+JO
+Jyesta Corporate Entity
+
+Other
+
+PI
+Pinnacle
+
+Other
+
+PE
+Pinnaclo Educare
+
+Other
+
+OW
+Oswal Woollen Mills Ltd.
+
+Other
+
+PG
+PL Goel Steels Pvt. Ltd.
+
+Other
+
+AO
+AAPT Outsourcing Solutions Pvt. Ltd.
+
+Other
